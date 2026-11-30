@@ -1,4 +1,4 @@
-"""One-time setup: find creators for each niche through hashtags, keep those in the follower range.
+"""One-time setup: find public creators for each niche through hashtags. Any follower count.
 
   APIFY_TOKEN=... python discover.py           search, then write candidates.csv to review
   python discover.py --apply candidates.csv    add rows you marked approve=y to config.json
@@ -12,7 +12,7 @@ from collections import Counter
 from radar import ROOT, apify, load
 
 PER_HASHTAG = 20      # reels pulled per hashtag (30 on a paid plan)
-TOP_OWNERS = 60       # most-seen creators per niche whose follower count gets checked (80 on a paid plan)
+TOP_OWNERS = 60       # most-seen creators per niche whose profile gets checked (80 on a paid plan)
 SPEND_LIMIT = 4.5     # USD, whole search; fits Apify's free $5 a month (10 on a paid plan)
 SG_HINT = re.compile(r"singapore|\bsg\b|🇸🇬|新加坡", re.I)
 CHINESE = re.compile(r"[一-鿿]")
@@ -41,9 +41,8 @@ def search(cfg):
             handle = (p.get("username") or "").lower()
             about = f"{p.get('fullName') or ''} {p.get('biography') or ''}".replace("\n", " ")
             region = "sg" if handle in via_sg or SG_HINT.search(about) else "global"
-            low, high = cfg["followers"][region]
             followers = p.get("followersCount") or 0
-            if p.get("private") or not low <= followers <= high:
+            if p.get("private"):
                 continue
             rows.append({
                 "approve": "", "niche": n["id"], "handle": handle, "followers": followers, "region": region,

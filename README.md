@@ -5,8 +5,9 @@ across 6 niches picked for a Singapore property agent's personal brand, and
 puts them on one page with a "+ Calendar" button to plan his version.
 
 **Score** = a reel's views ÷ what that creator's reels usually have by the same age.
-10× means it's on pace for ten times their normal. Only reels at 2.5× or more show,
-up to 10 per niche and 2 per creator.
+10× means it's on pace for ten times their normal. Only reels at 4× or more show,
+highest first, up to 10 per niche and 2 per creator. There is no view minimum, and
+follower count never rules a creator in or out.
 
 **Hidden** = reels whose caption reads as an ad, an event or a life moment
 (`NOT_A_FORMAT` in `radar.py`). Paid reach and one-off occasions spike views
@@ -47,7 +48,7 @@ instead. Creators whose reels are mostly that get listed under Accounts to repla
 
 ## Monthly upkeep
 
-The page lists accounts to replace (quiet for 30 days, grew past the range, or gone).
+The page lists accounts to replace (quiet for 30 days, mostly ads or events, or gone).
 Run `discover.py` again, approve replacements, delete the old ones from `config.json`.
 
 ## Costs
