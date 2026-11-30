@@ -1,0 +1,41 @@
+name: Switch to the 4x rules on 29 Dec
+
+# The new rules wait on the rules-4x branch. This merges them on 29 December.
+# Running it by hand before that date only rehearses: nothing is pushed.
+
+on:
+  schedule:
+    - cron: "0 1 29 12 *"    # 29 December, 9am Singapore time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Merge the waiting rules
+        run: |
+          waiting=$(git ls-remote --heads origin rules-4x)
+          if [ -z "$waiting" ]; then
+            echo "Nothing waiting. The switch has already happened or was cancelled."
+            exit 0
+          fi
+          git config user.name "reel-radar"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin rules-4x
+          git merge --no-ff -m "Switch to the 4x rules" FETCH_HEAD
+          python test_radar.py
+          if [[ "$(date -u +%F)" < "2026-12-29" ]]; then
+            echo "Rehearsal only: merge and tests passed, nothing pushed."
+            exit 0
+          fi
+          git push origin HEAD:main
+          git push origin --delete rules-4x
