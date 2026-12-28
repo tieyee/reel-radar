@@ -1,7 +1,7 @@
 {
  "spend": {
   "month": "2026-12",
-  "usd": 0.97
+  "usd": 1.43
  },
  "health": {
   "month": "2026-12",
@@ -29,10 +29,6 @@
   ]
  },
  "shown": [
-  "Dg2m7Crs02I",
-  "DhDa7j2qRqV",
-  "DhJxRmYSDx2",
-  "DhJ9si_gAmS",
-  "DhFc7xsga2O"
+  "DhSgBKDz1Ra"
  ]
 }

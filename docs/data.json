@@ -1,122 +1,52 @@
 {
- "generated": "2026-12-21T06:45:50+00:00",
- "curve_learned": false,
+ "generated": "2026-12-28T07:39:36+00:00",
+ "curve_learned": true,
  "own": null,
  "niches": [
   {
    "id": "realestate",
    "name": "Real estate agents",
    "color": "#9FD3C1",
-   "reels": [],
+   "reels": [
+    {
+     "code": "DhSgBKDz1Ra",
+     "url": "https://www.instagram.com/p/DhSgBKDz1Ra/",
+     "owner": "yaseenproperty",
+     "niche": "realestate",
+     "score": 4.8,
+     "age_days": 4.8,
+     "views": 7779,
+     "caption": "Brand New For Sale | #mrmrsyaseen\n\n•HDB 5I \n•525B Pasir Ris St 51\n•113 sqm, 3rd Floor, Corner Unit\n•Well Kept • Move In Condition \n•Fully Airconditioned \n•North West Facing •Greenery View.\n•Short Walk To MRT & Malls\n\n3 Months Extension Required \nAsking $899k Neg\n\nContact Us For More Information or For An Exclusive Viewing Appointment.\n\n#mrmrsyaseen #yourpreferredpropertyagent #preferreddivision #h",
+     "audio": "Original audio",
+     "posted": "2026-12-23T11:18:09+00:00",
+     "lang": "en",
+     "early": false,
+     "seen": false,
+     "skip": null,
+     "thumb": "thumbs/DhSgBKDz1Ra.jpg"
+    }
+   ],
    "hidden": []
   },
   {
    "id": "fitness",
    "name": "Health and fitness",
    "color": "#F3D57A",
-   "reels": [
-    {
-     "code": "DhJ9si_gAmS",
-     "url": "https://www.instagram.com/p/DhJ9si_gAmS/",
-     "owner": "swashed",
-     "niche": "fitness",
-     "score": 3.5,
-     "age_days": 1.1,
-     "views": 17398,
-     "caption": "Did not buy travel insurance for this \n\n📍Kin Leong Valley\n\n#ipoh #sgtravel #sgrunners #upsidedown",
-     "audio": "Original audio",
-     "posted": "2026-12-20T03:44:05+00:00",
-     "lang": "en",
-     "early": true,
-     "seen": false,
-     "skip": null,
-     "thumb": null
-    },
-    {
-     "code": "DhFc7xsga2O",
-     "url": "https://www.instagram.com/p/DhFc7xsga2O/",
-     "owner": "swashed",
-     "niche": "fitness",
-     "score": 2.6,
-     "age_days": 2.9,
-     "views": 18695,
-     "caption": "Is this a good time to start exploring philosophy like whether there’s any proof that there’s another consciousness other than your own or is everyone else just a fragment of your imagination or something that someone or something else made you believe that they exist? \n\nAnd can someone explain to me why although there’s no obvious jam my bus is moving at the speed of 20 mins closer to my destinat",
-     "audio": "One In A Million by Bosson",
-     "posted": "2026-12-18T09:46:29+00:00",
-     "lang": "en",
-     "early": false,
-     "seen": false,
-     "skip": null,
-     "thumb": "thumbs/DhFc7xsga2O.jpg"
-    }
-   ],
+   "reels": [],
    "hidden": []
   },
   {
    "id": "family",
    "name": "Family, dad and dog",
    "color": "#F2B6A0",
-   "reels": [
-    {
-     "code": "DhJxRmYSDx2",
-     "url": "https://www.instagram.com/p/DhJxRmYSDx2/",
-     "owner": "thenewageparents",
-     "niche": "family",
-     "score": 8.5,
-     "age_days": 1.2,
-     "views": 9901,
-     "caption": "𝐋𝐚𝐬𝐭 𝐜𝐡𝐚𝐧𝐜𝐞! 𝐀 𝐅𝐑𝐄𝐄 𝐋𝐄𝐆𝐎 𝐒𝐚𝐧𝐭𝐚’𝐬 𝐓𝐨𝐲 𝐅𝐚𝐜𝐭𝐨𝐫𝐲 on Orchard Road—and kids walk away with a Make & Take mini-build! 🧱🎄\n\nWe dropped by the @orchardroad.sg - 𝐋𝐄𝐆𝐎 𝐒𝐚𝐧𝐭𝐚’𝐬 𝐓𝐨𝐲 𝐅𝐚𝐜𝐭𝐨𝐫𝐲 opposite Ngee Ann City Fountain to try all 3 free workshop missions. ✨\n\nComplete all 3 to redeem a @lego Voucher—plus kids aged 4–12 get a 𝐅𝐑𝐄𝐄 𝐋𝐄𝐆𝐎 𝐌𝐚𝐤𝐞 & 𝐓𝐚𝐤𝐞 𝐦𝐢𝐧𝐢-𝐛𝐮𝐢𝐥𝐝 (while stocks last, 1 per person)!\n\n⏰ Free activity ",
-     "audio": "So Simple by Giulio Cercato",
-     "posted": "2026-12-20T02:05:26+00:00",
-     "lang": "en",
-     "early": true,
-     "seen": false,
-     "skip": null,
-     "thumb": "thumbs/DhJxRmYSDx2.jpg"
-    }
-   ],
+   "reels": [],
    "hidden": []
   },
   {
    "id": "travel",
    "name": "Travel",
    "color": "#A8C8E8",
-   "reels": [
-    {
-     "code": "Dg2m7Crs02I",
-     "url": "https://www.instagram.com/p/Dg2m7Crs02I/",
-     "owner": "ryanxgenesis",
-     "niche": "travel",
-     "score": 37.8,
-     "age_days": 8.6,
-     "views": 11810,
-     "caption": "❄️ A whole new level of winter adventure in Harbin! 🛟🏔️\nRacing through a lake of snow, screaming with excitement, and making unforgettable family memories. Harbin snow rafting was an absolute blast! 🥶❤️\n#Harbin #HarbinWinter #SnowRafting #WinterAdventure #FamilyTravel ChinaTravel",
-     "audio": "Pale Moonlight（清浅月光） by 宋骏宇, S1ent",
-     "posted": "2026-12-12T15:21:33+00:00",
-     "lang": "zh",
-     "early": false,
-     "seen": false,
-     "skip": null,
-     "thumb": "thumbs/Dg2m7Crs02I.jpg"
-    },
-    {
-     "code": "DhDa7j2qRqV",
-     "url": "https://www.instagram.com/p/DhDa7j2qRqV/",
-     "owner": "shrugmyshoulder",
-     "niche": "travel",
-     "score": 2.8,
-     "age_days": 3.7,
-     "views": 41867,
-     "caption": "Seated between two ARMYs 🪖💜\n\n#BTS_THECITY_ARIRANG_SINGAPORE",
-     "audio": "Original audio",
-     "posted": "2026-12-17T14:49:10+00:00",
-     "lang": "en",
-     "early": false,
-     "seen": false,
-     "skip": null,
-     "thumb": "thumbs/DhDa7j2qRqV.jpg"
-    }
-   ],
+   "reels": [],
    "hidden": []
   },
   {
@@ -124,24 +54,7 @@
    "name": "Home renovation and interior",
    "color": "#C9B8E6",
    "reels": [],
-   "hidden": [
-    {
-     "code": "Dg3jmd3zuvR",
-     "url": "https://www.instagram.com/p/Dg3jmd3zuvR/",
-     "owner": "ourkozykorner",
-     "niche": "reno",
-     "score": 9.9,
-     "age_days": 8.3,
-     "views": 89074,
-     "caption": "aahhhh my pinterest board came to life this year :) three DIY home christmas decor ideas that turned out so much better than we expected! \n\nMost of these items are found from Mr DIY (except the garland) - the store has a pretty extensive Christmas range this year, including nice fairy lights, and berry sprigs. Though by now, a lot of the more popular things might be sold out already! By the way, I",
-     "audio": "Original audio",
-     "posted": "2026-12-13T00:11:09+00:00",
-     "lang": "en",
-     "early": false,
-     "seen": false,
-     "skip": "Event or news"
-    }
-   ]
+   "hidden": []
   },
   {
    "id": "finance",
@@ -180,34 +93,34 @@
   {
    "handle": "littledayout",
    "niche": "family",
-   "reason": "Mostly ads, events or life moments: 17 of their last 23 reels. Their spikes teach no format."
+   "reason": "Mostly ads, events or life moments: 20 of their last 27 reels. Their spikes teach no format."
   },
   {
    "handle": "qinlovesmacaronsss",
    "niche": "travel",
-   "reason": "Mostly ads, events or life moments: 10 of their last 14 reels. Their spikes teach no format."
+   "reason": "Mostly ads, events or life moments: 11 of their last 15 reels. Their spikes teach no format."
   },
   {
    "handle": "ryanxgenesis",
    "niche": "travel",
-   "reason": "Mostly ads, events or life moments: 23 of their last 45 reels. Their spikes teach no format."
+   "reason": "Mostly ads, events or life moments: 23 of their last 46 reels. Their spikes teach no format."
   },
   {
    "handle": "shrugmyshoulder",
    "niche": "travel",
-   "reason": "Mostly ads, events or life moments: 27 of their last 35 reels. Their spikes teach no format."
+   "reason": "Mostly ads, events or life moments: 29 of their last 37 reels. Their spikes teach no format."
   },
   {
    "handle": "thenewageparents",
    "niche": "family",
-   "reason": "Mostly ads, events or life moments: 24 of their last 36 reels. Their spikes teach no format."
+   "reason": "Mostly ads, events or life moments: 25 of their last 38 reels. Their spikes teach no format."
   }
  ],
- "status": "Found 5 standout reels you can copy, and hid 1 that spiked as ads, events or life moments.",
+ "status": "Found 1 standout reels you can copy.",
  "spend": {
   "month": "2026-12",
-  "usd": 0.97,
+  "usd": 1.43,
   "cap": 25
  },
- "checked": "2026-12-21T06:45:50+00:00"
+ "checked": "2026-12-28T07:39:36+00:00"
 }
