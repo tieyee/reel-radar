@@ -280,7 +280,7 @@ def main():
     # Forget reels older than 120 days.
     reels = {c: r for c, r in reels.items() if age_days(r["posted"], at) <= 120}
 
-    # Once a month: flag creators who went quiet or grew past the range.
+    # Once a month: flag creators who went quiet or disappeared, and note follower counts to show on cards.
     health = state.get("health", {})
     if health.get("month") != month and len(accounts) * price <= room():
         profiles, usd = apify(cfg["actors"]["profiles"], {"usernames": list(accounts)}, room())
@@ -288,19 +288,16 @@ def main():
         followers = {(p.get("username") or "").lower(): p.get("followersCount") for p in profiles}
         flags = []
         for h, a in accounts.items():
-            top = cfg["followers"][a.get("region", "global")][1]
             last = max((r["posted"] for r in reels.values() if r["owner"] == h), default=None)
-            f = followers.get(h)
-            if f is None:
+            if followers.get(h) is None:
                 reason = "Profile not found. It may be renamed, private or deleted."
-            elif f > top:
-                reason = f"Grew to {f:,} followers, past the {top:,} limit."
             elif last is None or age_days(last, at) > 30:
                 reason = "No reels in the last 30 days."
             else:
                 continue
             flags.append({"handle": h, "niche": a["niche"], "reason": reason})
-        health = {"month": month, "flags": flags}
+        health = {"month": month, "flags": flags,
+                  "followers": {h: f for h, f in followers.items() if f is not None}}
 
     # Score.
     pts, learned = learn_curve(reels)
@@ -318,6 +315,7 @@ def main():
         card = {
             "code": r["code"], "url": r["url"], "owner": r["owner"], "niche": r["niche"],
             "score": score, "age_days": round(age, 1), "views": views,
+            "followers": health.get("followers", {}).get(r["owner"]),
             "caption": r["caption"], "audio": r["audio"], "posted": r["posted"],
             "lang": accounts.get(r["owner"], {}).get("lang", "en"),
             "early": age < cfg["early_days"], "seen": r["code"] in shown_before,

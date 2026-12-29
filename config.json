@@ -7,23 +7,13 @@
     "profiles": "apify/instagram-profile-scraper",
     "hashtags": "apify/instagram-hashtag-scraper"
   },
-  "min_score": 2.5,
+  "min_score": 4,
   "per_niche": 10,
   "per_creator": 2,
   "max_age_days": 14,
   "early_days": 2,
   "reels_first_fetch": 20,
   "reels_weekly_fetch": 8,
-  "followers": {
-    "sg": [
-      2000,
-      60000
-    ],
-    "global": [
-      5000,
-      30000
-    ]
-  },
   "niches": [
     {
       "id": "realestate",
